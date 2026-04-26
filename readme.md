@@ -12,6 +12,8 @@ Twitter Customer Support dataset (TWCS) – 2.8 million tweets from customer sup
 Only inbound customer tweets are used for classification.  
 Labels are generated using keyword matching (billing, technical, delivery, account, general).
 
+**Dataset Link:** [Customer Support on Twitter - Kaggle](https://www.kaggle.com/datasets/thoughtvector/customer-support-on-twitter)
+
 ---
 
 ## Approach
@@ -52,11 +54,11 @@ Labels are generated using keyword matching (billing, technical, delivery, accou
 
 ### Per-Class F1 Scores
 
-![Per-Class F1](./outputs/per_class_f1.png)
+![Per-Class F1](./outputs/evaluation/per_class_f1.png)
 
 ### Confusion Matrix
 
-![Confusion Matrix](./outputs/confusion_matrix.png)
+![Confusion Matrix](./outputs/evaluation/confusion_matrix.png)
 
 ### Sample Predictions
 
@@ -83,10 +85,7 @@ Labels are generated using keyword matching (billing, technical, delivery, accou
   - Generate responses grounded in retrieved documents
 - Add fact-checking and hallucination detection
 
-### Deployment
-- Package the classifier as a FastAPI microservice
-- Use streaming inference for real-time chat applications
-- Store predictions and generated responses for continuous improvement
+
 
 ---
 
