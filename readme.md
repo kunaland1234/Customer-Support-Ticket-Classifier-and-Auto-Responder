@@ -54,11 +54,11 @@ Labels are generated using keyword matching (billing, technical, delivery, accou
 
 ### Per-Class F1 Scores
 
-![Per-Class F1](./outputs/evaluation/per_class_f1.png)
+![Per-Class F1](./outputs/per_class_f1.png)
 
 ### Confusion Matrix
 
-![Confusion Matrix](./outputs/evaluation/confusion_matrix.png)
+![Confusion Matrix](./outputs/confusion_matrix.png)
 
 ### Sample Predictions
 
